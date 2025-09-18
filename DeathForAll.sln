@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeathForAll", "DeathForAll.csproj", "{3F9DD9A5-D92A-47C6-8162-9340EB32BB32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F9DD9A5-D92A-47C6-8162-9340EB32BB32}.Debug|x64.ActiveCfg = Debug|x64
+		{3F9DD9A5-D92A-47C6-8162-9340EB32BB32}.Debug|x64.Build.0 = Debug|x64
+		{3F9DD9A5-D92A-47C6-8162-9340EB32BB32}.Release|x64.ActiveCfg = Release|x64
+		{3F9DD9A5-D92A-47C6-8162-9340EB32BB32}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C15F5E15-D136-4523-95D7-9DA1EA9D1C56}
+	EndGlobalSection
+EndGlobal
